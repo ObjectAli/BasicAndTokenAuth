@@ -1,0 +1,12 @@
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\AuthGatewayStarter.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\AuthGatewayUserLoader.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\config\AuthenticationConfig.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\config\GatewayUserDetailsImpl.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\controller\AuthController.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\model\GatewayUser.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\model\JwtResponse.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\model\LoginRequest.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\model\ValidateTokenDto.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\provider\JwtTokenProvider.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\repository\GatewayUserRepository.java
+C:\Projects\AuthDispatcherPrototype\auth-gateway\src\main\java\auth\gateway\сontract\AuthControllerContract.java

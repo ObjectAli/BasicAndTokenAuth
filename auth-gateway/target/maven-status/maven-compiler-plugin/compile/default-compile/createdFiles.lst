@@ -1,0 +1,12 @@
+auth\gateway\model\ValidateTokenDto.class
+auth\gateway\provider\JwtTokenProvider.class
+auth\gateway\controller\AuthController.class
+auth\gateway\сontract\AuthControllerContract.class
+auth\gateway\model\GatewayUser.class
+auth\gateway\repository\GatewayUserRepository.class
+auth\gateway\model\JwtResponse.class
+auth\gateway\model\LoginRequest.class
+auth\gateway\config\GatewayUserDetailsImpl.class
+auth\gateway\AuthGatewayUserLoader.class
+auth\gateway\AuthGatewayStarter.class
+auth\gateway\config\AuthenticationConfig.class
